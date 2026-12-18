@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f7fb;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #0e335c;
+    color: #ffffff;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto auto;
+    column-gap: 12px;
+    align-items: center;
+    padding: 15px 60px;
+}
+
+#logo {
+    grid-row: 1 / 3;
+    width: 44px;
+    height: 44px;
+    background-color: #ffcc4d;
+    color: #0e335c;
+    font-size: 22px;
+    font-weight: 700;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo_name {
+    grid-column: 2;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+    align-self: end;
+}
+
+#logo_des {
+    grid-column: 2;
+    font-size: 11px;
+    color: #d1d5db;
+    margin: 0;
+    align-self: start;
+}
+
+#nav {
+    grid-column: 3;
+    grid-row: 1 / 3;
+    display: flex;
+    gap: 28px;
+}
+
+#nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: capitalize;
+    transition: color 0.2s ease;
+}
+
+#nav a:hover {
+    color: #ffcc4d;
+}
+
+/* Hero / Welcome Section */
+#about {
+    height: 420px;
+    background: linear-gradient(rgba(14, 51, 92, 0.72), rgba(14, 51, 92, 0.72)),
+                url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+}
+
+#welcome {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+#description {
+    max-width: 680px;
+    font-size: 16px;
+    color: #e5e7eb;
+    margin-bottom: 26px;
+}
+
+#addmision_btn {
+    background-color: #ffcc4d;
+    color: #0e335c;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#addmision_btn:hover {
+    background-color: #f5bc2d;
+}
+
+/* Our Courses Section */
+#courses_section {
+    background-color: #f8fafc;
+    padding: 70px 40px;
+    text-align: center;
+}
+
+#heading {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0e335c;
+    margin-bottom: 8px;
+    text-transform: capitalize;
+}
+
+#courses_des {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 40px;
+}
+
+/* Outer Course Cards Container */
+#courses_section > .course {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+/* Individual Course Cards */
+#courses_section > .course > div {
+    background-color: #ffffff;
+    width: 340px;
+    padding: 32px 26px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    border-bottom: 4px solid #f5b726;
+    text-align: center;
+}
+
+#courses_section > .course > div > div {
+    font-size: 36px;
+    margin-bottom: 14px;
+}
+
+#courses_section > .course > div h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0e335c;
+    margin-bottom: 12px;
+    text-transform: capitalize;
+}
+
+#courses_section > .course > div p {
+    font-size: 13.5px;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* Admission Enquiry Section */
+#form {
+    background-color: #eaf0f8;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#form_heading {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0e335c;
+    margin-bottom: 8px;
+}
+
+#form_des {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 35px;
+}
+
+#form form {
+    background-color: #ffffff;
+    max-width: 580px;
+    margin: 0 auto;
+    padding: 36px 34px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    text-align: left;
+}
+
+#form .mb-3,
+#form .form-group {
+    margin-bottom: 20px;
+}
+
+#form label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 7px;
+}
+
+#form input,
+#form select,
+#form textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #374151;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+#form input:focus,
+#form select:focus,
+#form textarea:focus {
+    border-color: #0e335c;
+    box-shadow: 0 0 0 0.15rem rgba(14, 51, 92, 0.15);
+}
+
+#form form button {
+    width: 100%;
+    padding: 13px;
+    background-color: #0e335c;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#form form button:hover {
+    background-color: #15467d;
+}
+
+/* Footer */
+footer {
+    background-color: #0e335c;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px 24px;
+}
+
+footer h5 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13.5px;
+    color: #d1d5db;
+    margin-bottom: 6px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        grid-template-columns: auto 1fr;
+        padding: 18px 20px;
+    }
+
+    #nav {
+        grid-column: 1 / 3;
+        grid-row: 3;
+        margin-top: 12px;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    #welcome {
+        font-size: 30px;
+    }
+}
