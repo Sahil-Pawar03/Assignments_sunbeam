@@ -1,298 +1,72 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Sunbeam Institute of Information Technology</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: Arial, sans-serif;
-    }
-
-    body {
-      background-color: #f4f6f9;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    header {
-      background-color: #003366;
-      color: white;
-      padding: 15px 20px;
-      text-align: center;
-    }
-
-    nav {
-      background-color: #00509e;
-      padding: 10px;
-      text-align: center;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 12px;
-      font-weight: bold;
-      cursor: pointer;
-    }
-
-    nav a:hover {
-      text-decoration: underline;
-    }
-
-    .container {
-      max-width: 800px;
-      margin: 25px auto;
-      padding: 20px;
-      background: white;
-      border-radius: 6px;
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-    }
-
-    .page {
-      display: none;
-    }
-
-    .page.active {
-      display: block;
-    }
-
-    h2 {
-      color: #003366;
-      margin-bottom: 12px;
-    }
-
-    p, ul {
-      margin-bottom: 12px;
-    }
-
-    ul {
-      padding-left: 20px;
-    }
-
-    form label {
-      display: block;
-      margin-top: 10px;
-      font-weight: bold;
-    }
-
-    form input, form select, form textarea {
-      width: 100%;
-      padding: 8px;
-      margin-top: 5px;
-      border: 1px solid #ccc;
-      border-radius: 4px;
-    }
-
-    button {
-      margin-top: 15px;
-      padding: 10px 18px;
-      background-color: #00509e;
-      color: white;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background-color: #003366;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 10px;
-    }
-
-    table, th, td {
-      border: 1px solid #ccc;
-    }
-
-    th, td {
-      padding: 10px;
-      text-align: left;
-    }
-
-    th {
-      background-color: #e6eef7;
-    }
-
-    footer {
-      text-align: center;
-      padding: 12px;
-      background-color: #003366;
-      color: white;
-      margin-top: 30px;
-      font-size: 14px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Institute | Home</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Sunbeam Institute of Information Technology</h1>
-  </header>
+<header>
+    <div class="logo">SUNBEAM <span>INSTITUTE</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="registration.html">Register</a>
+    </nav>
+</header>
 
-  <nav>
-    <a onclick="showPage('home')">Home</a>
-    <a onclick="showPage('about')">About Us</a>
-    <a onclick="showPage('courses')">Courses</a>
-    <a onclick="showPage('admission')">Admission</a>
-    <a onclick="showPage('contact')">Contact Us</a>
-    <a onclick="showPage('login')">Login</a>
-    <a onclick="showPage('register')">Register</a>
-  </nav>
+<section class="hero">
+    <img src="2.jpg">
+    <h1>Welcome to Sunbeam Institute</h1>
+    <p>Learn Today, Lead Tomorrow!</p>
+    <p>Build your future with quality IT education and practical skills.</p>
+    <a href="courses.html" class="btn">Explore Courses</a>
+    <a href="admission.html" class="btn">Apply Now</a>
+</section>
 
-  <div class="container">
-
-    <!-- Home Page -->
-    <div id="home" class="page active">
-      <h2>Welcome to Sunbeam Institute</h2>
-      <p>Sunbeam Institute of Information Technology is a leading training center providing quality IT education and career-focused courses.</p>
-      <p>Explore our programs, apply for admission, or sign in to your student account using the navigation bar above.</p>
+<div class="container">
+    <h2 class="section-title">Why Choose Sunbeam?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Expert Faculty</h3>
+            <p>Learn from experienced trainers and industry professionals.</p>
+        </div>
+        <div class="card">
+            <h3>Practical Learning</h3>
+            <p>Improve your knowledge through practical sessions and projects.</p>
+        </div>
+        <div class="card">
+            <h3>Career Support</h3>
+            <p>Get guidance and placement assistance for your career.</p>
+        </div>
     </div>
+</div>
 
-    <!-- About Us Page -->
-    <div id="about" class="page">
-      <h2>About Us</h2>
-      <p>Founded with a mission to deliver strong technical foundations, Sunbeam Institute trains students and working professionals in modern software technologies.</p>
-      <ul>
-        <li>Experienced faculty and hands-on lab sessions</li>
-        <li>Industry-aligned curriculum</li>
-        <li>Strong placement support and career guidance</li>
-      </ul>
-    </div>
+<div class="container">
+    <h2 class="section-title">Start Your IT Journey</h2>
+    <p class="section-text">
+        Discover new technologies, develop professional skills
+        and prepare yourself for opportunities in the IT industry.
+    </p>
+    <center>
+        <a href="about.html" class="btn">Know More About Us</a>
+    </center>
+</div>
 
-    <!-- Courses Page -->
-    <div id="courses" class="page">
-      <h2>Our Courses</h2>
-      <table>
-        <tr>
-          <th>Course Name</th>
-          <th>Duration</th>
-          <th>Mode</th>
-        </tr>
-        <tr>
-          <td>PG-DAC (Advanced Computing)</td>
-          <td>6 Months</td>
-          <td>Full-Time</td>
-        </tr>
-        <tr>
-          <td>PG-DMC (Mobile Computing)</td>
-          <td>6 Months</td>
-          <td>Full-Time</td>
-        </tr>
-        <tr>
-          <td>Java &amp; Spring Boot</td>
-          <td>2 Months</td>
-          <td>Online / Classroom</td>
-        </tr>
-        <tr>
-          <td>Web Development (HTML, CSS, JS)</td>
-          <td>1.5 Months</td>
-          <td>Online / Classroom</td>
-        </tr>
-      </table>
-    </div>
-
-    <!-- Admission Page -->
-    <div id="admission" class="page">
-      <h2>Admission Form</h2>
-      <p>Fill out the form below to apply for an upcoming batch.</p>
-      <form onsubmit="event.preventDefault(); alert('Admission form submitted!');">
-        <label for="name">Full Name</label>
-        <input type="text" id="name" required>
-
-        <label for="email">Email Address</label>
-        <input type="email" id="email" required>
-
-        <label for="phone">Phone Number</label>
-        <input type="tel" id="phone" required>
-
-        <label for="course">Select Course</label>
-        <select id="course">
-          <option>PG-DAC</option>
-          <option>PG-DMC</option>
-          <option>Java &amp; Spring Boot</option>
-          <option>Web Development</option>
-        </select>
-
-        <button type="submit">Apply Now</button>
-      </form>
-    </div>
-
-    <!-- Contact Us Page -->
-    <div id="contact" class="page">
-      <h2>Contact Us</h2>
-      <p><strong>Address:</strong> Hinjewadi / Market Yard, Pune, Maharashtra</p>
-      <p><strong>Email:</strong> info@sunbeaminfo.com</p>
-      <p><strong>Phone:</strong> +91 98765 43210</p>
-
-      <form onsubmit="event.preventDefault(); alert('Message sent!');">
-        <label for="cname">Your Name</label>
-        <input type="text" id="cname" required>
-
-        <label for="cemail">Your Email</label>
-        <input type="email" id="cemail" required>
-
-        <label for="message">Message</label>
-        <textarea id="message" rows="4" required></textarea>
-
-        <button type="submit">Send Message</button>
-      </form>
-    </div>
-
-    <!-- Login Page -->
-    <div id="login" class="page">
-      <h2>Student Login</h2>
-      <form onsubmit="event.preventDefault(); alert('Logged in!');">
-        <label for="lemail">Email</label>
-        <input type="email" id="lemail" required>
-
-        <label for="lpass">Password</label>
-        <input type="password" id="lpass" required>
-
-        <button type="submit">Login</button>
-      </form>
-      <p style="margin-top: 12px;">Don't have an account? <a href="#" onclick="showPage('register')">Register here</a></p>
-    </div>
-
-    <!-- Register Page -->
-    <div id="register" class="page">
-      <h2>Student Registration</h2>
-      <form onsubmit="event.preventDefault(); alert('Registered successfully!');">
-        <label for="rname">Full Name</label>
-        <input type="text" id="rname" required>
-
-        <label for="remail">Email</label>
-        <input type="email" id="remail" required>
-
-        <label for="rpass">Password</label>
-        <input type="password" id="rpass" required>
-
-        <label for="rcpass">Confirm Password</label>
-        <input type="password" id="rcpass" required>
-
-        <button type="submit">Register</button>
-      </form>
-      <p style="margin-top: 12px;">Already have an account? <a href="#" onclick="showPage('login')">Login here</a></p>
-    </div>
-
-  </div>
-
-  <footer>
-    <p>&copy; 2026 Sunbeam Institute of Information Technology</p>
-  </footer>
-
-  <script>
-    function showPage(pageId) {
-      const pages = document.querySelectorAll('.page');
-      pages.forEach(page => page.classList.remove('active'));
-      document.getElementById(pageId).classList.add('active');
-    }
-  </script>
+<footer>
+    <p>© 2026 Sunbeam Institute of Information Technology</p>
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="contact.html">Contact Us</a>
+    </p>
+</footer>
 
 </body>
 </html>
