@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous" />
+</head>
+
+<body>
+    <div class="container">
+        <div style="width: 100%; max-width: 450px; margin: auto;">
+            <div class="row mt-4">
+                <label for="inputId" class="col-sm-3 col-form-label col-form-label-lg">Id</label>
+                <div class="col-sm-9">
+                    <input type="number" class="form-control form-control-lg" id="inputId" placeholder="product id" />
+                </div>
+            </div>
+            <div class="row mt-4">
+                <label for="inputName" class="col-sm-3 col-form-label col-form-label-lg">Name</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control form-control-lg" id="inputName" placeholder="book name" />
+                </div>
+            </div>
+            <div class="row mt-4">
+                <label for="inputAuthor" class="col-sm-3 col-form-label col-form-label-lg">Author</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control form-control-lg" id="inputAuthor"
+                        placeholder="book author" />
+                </div>
+            </div>
+            <div class="row mt-4">
+                <label for="inputType" class="col-sm-3 col-form-label col-form-label-lg">Type</label>
+                <div class="col-sm-9">
+                    <select class="form-select form-select-lg" id="inputType">
+                        <option value="" selected disabled>Select type</option>
+                        <option value="Fiction">Fiction</option>
+                        <option value="Non-Fiction">Non-Fiction</option>
+                        <option value="Science">Science</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <label for="inputPrice" class="col-sm-3 col-form-label col-form-label-lg">Price</label>
+                <div class="col-sm-9">
+                    <input type="number" class="form-control form-control-lg" id="inputPrice"
+                        placeholder="book price" />
+                </div>
+            </div>
+            <div class="d-grid mt-4">
+                <button type="button" class="btn btn-primary btn-lg" onclick="saveProduct()">Save</button>
+            </div>
+        </div>
+
+        <table class="table table-hover mt-5">
+            <thead>
+                <tr>
+                    <th>id</th>
+                    <th>name</th>
+                    <th>author</th>
+                    <th>type</th>
+                    <th>price</th>
+                </tr>
+            </thead>
+            <tbody id="tbody_id"></tbody>
+            <tfoot></tfoot>
+        </table>
+    </div>
+
+    <script>
+        function saveProduct() {
+            const id = document.getElementById("inputId").value;
+            const name = document.getElementById("inputName").value;
+            const author = document.getElementById("inputAuthor").value;
+            const type = document.getElementById("inputType").value;
+            const price = document.getElementById("inputPrice").value;
+
+            const tbody = document.getElementById("tbody_id");
+            const row = `<tr>
+                    <td>${id}</td>
+                    <td>${name}</td>
+                    <td>${author}</td>
+                    <td>${type}</td>
+                    <td>${price}</td>
+                </tr>`;
+            tbody.innerHTML += row;
+
+        }
+    </script>
+</body>
+
+</html>
