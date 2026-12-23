@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter - Application</title>
+</head>
+<body>
+    <div>
+        <div>
+            <h1>💻 Counter Application</h1>
+            <input type="number" id="counterInput" placeholder="Enter a number">
+            <button onclick="incrementCounter()">Increment</button>
+            <button onclick="decrementCounter()">Decrement</button>
+            <button onclick="resetCounter()">Reset</button>
+        </div>
+    </div>
+
+    <script>
+        let counter = 0;
+
+        function incrementCounter() {
+            const inputValue = parseInt(document.getElementById('counterInput').value);
+            if (!isNaN(inputValue)) {
+                counter +=inputValue;
+                updateCounterDisplay();
+            }
+        }
+
+        function decrementCounter() {
+            const inputValue = parseInt(document.getElementById('counterInput').value);
+            if (!isNaN(inputValue)) {
+                counter -= inputValue;
+                updateCounterDisplay();
+            }
+        }
+
+        function resetCounter() {
+            counter = 0;
+            updateCounterDisplay();
+        }
+
+        function updateCounterDisplay() {
+            document.getElementById('counterInput').value = counter;
+        }
+    </script>
+</body>
+</html>
