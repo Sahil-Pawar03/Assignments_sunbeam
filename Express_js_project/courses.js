@@ -14,7 +14,7 @@ app.get('/courses',async (req,res)=>{
 })
 
 app.get('/courses/:courseid',async (req,res)=>{
-    const sql="Select * from users where course=?"
+    const sql="Select * from courses where course_id=?"
     const [result]=await db.execute(sql,[req.params.courseid])
     res.json(result)
 })
@@ -32,7 +32,7 @@ app.post('/courses',async (req,res)=>{
 })
 
 app.put('/courses/:courseid',async (req,res)=>{
-    const sql="update courses set course_name=?, description=?, start_date=?, end_date=?, total_planned_hours=?, status=? where user_id=?"
+    const sql="update courses set course_name=?, description=?, start_date=?, end_date=?, total_planned_hours=?, status=? where course_id=?"
     const {course_name,description,start_date,end_date,total_planned_hours,status} = req.body
     const [result]=await db.execute(sql,[course_name,description,start_date,end_date,total_planned_hours,status, req.params.courseid])
     if(result.affectedRows===1){
