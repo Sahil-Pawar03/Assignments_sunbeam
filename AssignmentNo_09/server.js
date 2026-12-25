@@ -12,7 +12,7 @@ app.use("/users",userRouter)
 app.use("/courses",courseRouter)
 app.use("/modules",moduleRouter)
 
-app.listen(process.env.PORT,(err)=>{
+app.listen(process.env.PORT,"0.0.0.0",(err)=>{
     if(!err){
         console.log(`Connected to ${process.env.PORT}`)
     }else{
