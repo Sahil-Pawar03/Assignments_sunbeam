@@ -1,5 +1,5 @@
 const jwt=require('jsonwebtoken')
-const dotenv=require('dotenv')
+const dotenv=require('dotenv').config()
 
 const {success,error}=require('./apiResponse')
 
