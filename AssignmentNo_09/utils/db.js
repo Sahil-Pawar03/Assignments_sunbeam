@@ -10,7 +10,8 @@ const db=mysql.createPool({
     user:process.env.Db_username,
     database:process.env.Db_database,
     connctionLimit:10,
-    waitForConnections:true
+    waitForConnections:true,
+    allowPublicKeyRetrieval:true
 })
 
 module.exports=db
